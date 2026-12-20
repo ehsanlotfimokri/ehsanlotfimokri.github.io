@@ -13,7 +13,7 @@ profile:
     <p>Rutgers University</p>
     <p>Newark, New Jersey</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
